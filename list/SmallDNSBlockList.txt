@@ -1,19 +1,19 @@
 ! Title: SmallDNSBlockList
 ! Description: A smaller DNS blocklist for lighter-weight protection.
-! Version: 17.95
-! Last modified: 2026-12-04T22:30:51Z
+! Version: 17.96
+! Last modified: 2026-12-04T23:31:00Z
 ! License: https://github.com/resname/UltimateDNSBlockList/blob/main/LICENSE
 !
-! Line Count: 129716
+! Line Count: 129728
 !
 ! ========== Begin Blocklist ==========
 [Adblock Plus]
-! Version: 202612041606
+! Version: 202612042327
 ! Title: oisd small
 ! Description: Block. Don't break.
 ! Syntax: Adblock Plus Filter List
-! Entries: 64177
-! Last modified: 2026-12-04T16:06:58+0000
+! Entries: 64176
+! Last modified: 2026-12-04T23:27:38+0000
 ! Expires: 1 hours
 ! License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ! Maintainer: Stephan van Ruth
@@ -57015,7 +57015,6 @@
 ||vialotadom.com^
 ||vibeaconstr.onezapp.com^
 ||vibnpoar.com^
-||vibrantmedia.com^
 ||vibrantscale.com^
 ||vibrateanytime.com^
 ||vibtrvfiegdpi.site^
@@ -64204,10 +64203,10 @@
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Expires: 8 hours
-! Last modified: 04 Dec 2026 15:01 UTC
-! Version: 2026.1204.1501.57
+! Last modified: 04 Dec 2026 22:40 UTC
+! Version: 2026.1204.2240.59
 ! Syntax: AdBlock
-! Number of entries: 87882
+! Number of entries: 87888
 !
 ||telemetry.001-studio.com^
 ||00254ap.00254ab6322fb418ceb2495152f81bcc5259a917.com^
@@ -66278,6 +66277,7 @@
 ||analytics.aile-st.com^
 ||analytics.ailogik.net^
 ||opentelemetry.aim.security^
+||apl-ia.aimatch.com^
 ||bclays-ads.aimatch.com^
 ||cent-ia.aimatch.com^
 ||cnc1-ads.aimatch.com^
@@ -67059,6 +67059,7 @@
 ||adserver-alb-prod-1154786121.us-east-1.elb.amazonaws.com^
 ||adserver-load-balancer-449180619.us-east-1.elb.amazonaws.com^
 ||adserver-part-794439753.us-east-1.elb.amazonaws.com^
+||adserver-prod2-alb-924808160.us-east-1.elb.amazonaws.com^
 ||adserver-pub1-272401888.us-east-1.elb.amazonaws.com^
 ||alb-analytics-relayapi-1737095247.us-east-1.elb.amazonaws.com^
 ||ana-collector-alb-eu-iron-2062175545.us-east-1.elb.amazonaws.com^
@@ -67112,6 +67113,7 @@
 ||snowplow-privado-stage-alb-453498469.us-east-1.elb.amazonaws.com^
 ||sp-collector-lb-2104379155.us-east-1.elb.amazonaws.com^
 ||sp-prod-collector-lb-8027305.us-east-1.elb.amazonaws.com^
+||srta-prod-blue-beacon-1406921390.us-east-1.elb.amazonaws.com^
 ||tagcontrol-collector-v2-prod-1517665634.us-east-1.elb.amazonaws.com^
 ||telemetry-prod-1054754349.us-east-1.elb.amazonaws.com^
 ||thrad-ad-server-alb-893608254.us-east-1.elb.amazonaws.com^
@@ -67269,6 +67271,7 @@
 ||sponsor-logos.s3.amazonaws.com^
 ||surveygizmobeacon.s3.amazonaws.com^
 ||syncplusconfig.s3.amazonaws.com^
+||tcs-mdr-collector-cloud-prod-downloads-art514.s3.amazonaws.com^
 ||telemetry-production-bucket-us.s3.amazonaws.com^
 ||tracking-scripts.s3.amazonaws.com^
 ||twitter-badges.s3.amazonaws.com^
@@ -79609,7 +79612,6 @@
 ||analytics.clasohlson.com^
 ||plausible.classdojo.com^
 ||analyticsplus.classlink.com^
-||matomo.clatronic.de^
 ||analytics.claudeupdates.dev^
 ||ads.clay.global^
 ||analytics.clean-invoice.de^
@@ -88594,6 +88596,7 @@
 ||perf-ap1.hsforms.com^
 ||perf-na2.hsforms.com^
 ||px.hsmedia.ru^
+||wordcountly.com.cdn.hstgr.net^
 ||matomo.srv1000445.hstgr.cloud^
 ||matomo.hsu-hh.de^
 ||sst.hsu-innovationhub.de^
@@ -97999,7 +98002,6 @@
 ||prderrordumphsm.samsungcloudsolution.com^
 ||prderrordumpssm.samsungcloudsolution.net^
 ||report.gras.samsungdm.com^
-||us-report.gras.samsungdm.com^
 ||diagmon-policy.samsungdm.com^
 ||stg-apigw.samsungdmroute.com^
 ||apu.samsungelectronics.com^
@@ -106016,7 +106018,6 @@
 ||aagzz.com^
 ||aahsolutions.net^
 ||aahvz.top^
-||aahzgywgksgwh.site^
 ||aaomf.org^
 ||aapwdqx.in^
 ||aarbvsrdnhhidhwk.com^
@@ -106186,7 +106187,6 @@
 ||aciparis.com^
 ||ackjoyouslyonto.com^
 ||ackng.com^
-||acktihkhdeswy.website^
 ||aclhs.de^
 ||aclicktds.org^
 ||aclktrkr.com^
@@ -107196,10 +107196,20 @@
 ||aicheleholzgmbh.de^
 ||aichouphaugn.com^
 ||aiclaude.jp^
+||aicountly.academy^
+||aicountly.app^
+||aicountly.cloud^
+||aicountly.dev^
 ||aicountly.email^
+||aicountly.info^
+||aicountly.net^
+||aicountly.online^
+||aicountly.support^
+||aicountly.tech^
 ||aidbp.ca^
 ||aide-centre.fr^
 ||aidennapus.qpon^
+||aidiscountly.com^
 ||aidocs.uz^
 ||aidspectacle.com^
 ||aifishki.ru^
@@ -109739,6 +109749,7 @@
 ||browscience.com^
 ||browsekeeper.com^
 ||browser-addons.com^
+||browser-intake-datadoghq.online^
 ||browser-intake-ddog-gov.com^
 ||browser-statistik.de^
 ||browserbuilding.com^
@@ -111215,6 +111226,7 @@
 ||compao.com^
 ||compass-fit.jp^
 ||compelsfroze.com^
+||compingfoxlike.shop^
 ||complexknife.pro^
 ||complexpixel.com^
 ||complicated-power.com^
@@ -111886,6 +111898,7 @@
 ||daede.cn^
 ||dafapoker.com^
 ||daffyhazan.com^
+||daftarfilles.shop^
 ||daftarsituspoker.net^
 ||daftpage.com^
 ||daftsex.com^
@@ -115884,6 +115897,7 @@
 ||gsimvqfghc.com^
 ||gsjj.app^
 ||gsjxycs.com^
+||gskill.cfd^
 ||gsmbuzz.com^
 ||gspo.jp^
 ||gssdlc.com^
@@ -116478,7 +116492,6 @@
 ||hiwoenrep.ru^
 ||hj3z.com^
 ||hjbotih.cc^
-||hjtsqfnfukthp.space^
 ||hk821.com^
 ||hkl4h1trk.com^
 ||hlbmaat.com^
@@ -118214,6 +118227,7 @@
 ||kickupschape.com^
 ||kidangoctapla.com^
 ||kidrobotgames.com^
+||kidscollage128.live^
 ||kidsfondaco.cyou^
 ||kidsworldshoes.com^
 ||kiefferculpeo.com^
@@ -118819,7 +118833,6 @@
 ||lfhuaying.com^
 ||lfov.net^
 ||lfqvgmphn.com^
-||lfsnsremkyvxk.space^
 ||lfv8zk.ru^
 ||lg-gartengestaltung-gmbh.de^
 ||lgads.tv^
@@ -121332,7 +121345,6 @@
 ||octopodouthut.cyou^
 ||octossp.com^
 ||oculirellyan.com^
-||odbaxshtnupip.website^
 ||odcowbmwe.com^
 ||oddball-fat.pro^
 ||oddballmastageacidize.cfd^
@@ -121447,7 +121459,6 @@
 ||omberhymenia.cyou^
 ||omeda.com^
 ||ometria.com^
-||omfkankuuqaze.site^
 ||omg2.com^
 ||omgpm.com^
 ||omgt4.com^
@@ -122062,7 +122073,6 @@
 ||payperpost.com^
 ||paypop.org^
 ||pbbl.co^
-||pbsorpjxdwvta.website^
 ||pbstck.com^
 ||pbxesvirid.com^
 ||pc-agency24.de^
@@ -122240,6 +122250,7 @@
 ||pgs.io^
 ||phandorra.com^
 ||phanmemshare.com^
+||phardain.xyz^
 ||pharm-discounter.com^
 ||pharm-store.com^
 ||pharmacal.com^
@@ -123177,7 +123188,6 @@
 ||qemow.com^
 ||qepolax.com^
 ||qfgpgl.com^
-||qfjbjbmljscsr.space^
 ||qfs365.com^
 ||qgpyyoipci.com^
 ||qhigh.com^
@@ -126364,7 +126374,6 @@
 ||tcktp.com^
 ||tctm.co^
 ||tdataspace.com^
-||tddkvvwklmstj.online^
 ||tddmp.com^
 ||tds.io^
 ||tdska.cfd^
@@ -127932,6 +127941,7 @@
 ||valorwellnessfdnp.com^
 ||valuad.cloud^
 ||valueendogen.com^
+||valuemedia-ltd.com^
 ||valuercogent.com^
 ||valvalnumbest.com^
 ||valveguaruan.com^
@@ -128089,6 +128099,7 @@
 ||viagra-kamagra-obchod.cz^
 ||viantinc.com^
 ||viboom.com^
+||vibrantmedia.com^
 ||vic-m.co^
 ||vicaireresowscohol.cyou^
 ||vicingnutate.com^
@@ -128170,6 +128181,7 @@
 ||viki-play.com^
 ||vildnephila.qpon^
 ||villagetraitgarret.com^
+||villagybullion.cyou^
 ||villainoussession.com^
 ||villena.shop^
 ||vimforborn.cyou^
@@ -128348,7 +128360,6 @@
 ||vpscash.nl^
 ||vpsgu.cn^
 ||vpsvxhdzxnahs.website^
-||vpxlsuxtvmhui.space^
 ||vqserve.com^
 ||vratislavialex.pl^
 ||vrbrothers.com^
@@ -128443,7 +128454,6 @@
 ||vyzch7ppv.com^
 ||vz99.supply^
 ||vzla-qr.com^
-||vztkqvrpjkgjx.online^
 ||w-chat25.com^
 ||w-solarmovies.com^
 ||w0zk4pw7an.com^
@@ -128652,6 +128662,7 @@
 ||websalesusa.com^
 ||websanalytic.com^
 ||webserviceaward.com^
+||webshopbuydiscountly.com^
 ||websiteceo.com^
 ||websitelistbuilder.com^
 ||websiteperform.com^
@@ -128845,6 +128856,7 @@
 ||willowplain.me^
 ||wilmingtonwaterleaks.com^
 ||wilsonforminnesota.org^
+||wilted-rate.pro^
 ||win25keren.store^
 ||win32diskimager.org^
 ||win7sky.com^
